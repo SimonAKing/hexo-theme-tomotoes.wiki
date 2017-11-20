@@ -7,4 +7,3 @@
 - [安装](https://github.com/JinmaQAQ/hexo-theme-tomotoes/wiki/安装)
 - [配置](https://github.com/JinmaQAQ/hexo-theme-tomotoes/wiki/配置)
 - [常见问题](https://github.com/JinmaQAQ/hexo-theme-tomotoes/wiki/常见问题)
-- [更新日志](https://github.com/JinmaQAQ/hexo-theme-tomotoes/wiki/更新日志)
